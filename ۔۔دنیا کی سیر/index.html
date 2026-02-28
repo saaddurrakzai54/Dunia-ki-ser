@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دنیا کی سیر - Tour of the World</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts line Jameel Noori Nastaleeq alternative or Noto Nastaliq Urdu -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="book-container">
+        <!-- Cover Page -->
+        <div class="page cover-page active" id="page-0">
+            <div class="page-content center-content">
+                <h1 class="title-urdu">دنیا کی سیر</h1>
+                <h2 class="title-eng">Tour of the World</h2>
+                <p class="subtitle">مشہور ممالک اور ان کے تاریخی مقامات کا سفر</p>
+                <button class="open-book-btn" onclick="nextPage()">کتاب کھولیں</button>
+            </div>
+        </div>
+
+        <!-- Page 1: Taj Mahal -->
+        <div class="page" id="page-1">
+            <div class="page-content">
+                <div class="image-section">
+                    <img src="https://images.unsplash.com/photo-1564507592224-2fc58f2730a9?q=80&w=1470&auto=format&fit=crop" alt="تاج محل">
+                </div>
+                <div class="text-section">
+                    <h2 class="landmark-name">تاج محل</h2>
+                    <h3 class="location">آگرہ، بھارت</h3>
+                    <div class="details">
+                        <p><strong>تعمیر کا سال:</strong> 1632 - 1653</p>
+                        <p><strong>تفصیل:</strong> تاج محل بھارت کے شہر آگرہ میں دریائے جمنا کے کنارے واقع ایک مقبرہ ہے۔ اسے مغل شہنشاہ شاہ جہاں نے اپنی پسندیدہ بیوی ممتاز محل کی یاد میں تعمیر کروایا تھا۔ یہ دنیا کے سات عجائبات میں شمار ہوتا ہے اور مغل طرز تعمیر کا ایک شاہکار ہے۔</p>
+                    </div>
+                </div>
+                <div class="page-controls">
+                    <button class="nav-btn prev-btn" onclick="prevPage()">پچھلا صفحہ</button>
+                    <button class="nav-btn next-btn" onclick="nextPage()">اگلا صفحہ</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 2: Eiffel Tower -->
+        <div class="page" id="page-2">
+            <div class="page-content">
+                <div class="image-section">
+                    <img src="https://images.unsplash.com/photo-1511739001486-6abf10881c4e?q=80&w=1374&auto=format&fit=crop" alt="ایفل ٹاور">
+                </div>
+                <div class="text-section">
+                    <h2 class="landmark-name">ایفل ٹاور</h2>
+                    <h3 class="location">پیرس، فرانس</h3>
+                    <div class="details">
+                        <p><strong>تعمیر کا سال:</strong> 1887 - 1889</p>
+                        <p><strong>تفصیل:</strong> ایفل ٹاور پیرس، فرانس میں واقع ایک لوہے کا ٹاور ہے۔ یہ دنیا کی مشہور ترین اور پہچانی جانے والی عمارتوں میں سے ایک ہے۔ اسے گستاو ایفل نے 1889 کی عالمی نمائش کے لیے ڈیزائن کیا تھا۔</p>
+                    </div>
+                </div>
+                <div class="page-controls">
+                    <button class="nav-btn prev-btn" onclick="prevPage()">پچھلا صفحہ</button>
+                    <button class="nav-btn next-btn" onclick="nextPage()">اگلا صفحہ</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 3: Great Wall of China -->
+        <div class="page" id="page-3">
+            <div class="page-content">
+                <div class="image-section">
+                    <img src="https://images.unsplash.com/photo-1508804185872-d7bad8ed200d?q=80&w=1470&auto=format&fit=crop" alt="دیوار چین">
+                </div>
+                <div class="text-section">
+                    <h2 class="landmark-name">دیوار چین</h2>
+                    <h3 class="location">چین</h3>
+                    <div class="details">
+                        <p><strong>تعمیر کا سال:</strong> 7 ویں صدی قبل مسیح (مختلف ادوار)</p>
+                        <p><strong>تفصیل:</strong> دیوار چین پتھر اور مٹی سے بنی ایک طویل فصیل ہے جو چین کی شمالی سرحدوں کی حفاظت کے لیے تعمیر کی گئی تھی۔ یہ انسانی تاریخ کے سب سے بڑے تعمیراتی منصوبوں میں سے ایک ہے۔</p>
+                    </div>
+                </div>
+                <div class="page-controls">
+                    <button class="nav-btn prev-btn" onclick="prevPage()">پچھلا صفحہ</button>
+                    <button class="nav-btn next-btn" onclick="nextPage()">اگلا صفحہ</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 4: Pyramids of Giza -->
+        <div class="page" id="page-4">
+            <div class="page-content">
+                <div class="image-section">
+                    <img src="https://images.unsplash.com/photo-1539667468225-eebb663053e6?q=80&w=1634&auto=format&fit=crop" alt="اہرام مصر">
+                </div>
+                <div class="text-section">
+                    <h2 class="landmark-name">اہرام مصر (غزہ کے اہرام)</h2>
+                    <h3 class="location">قاہرہ، مصر</h3>
+                    <div class="details">
+                        <p><strong>تعمیر کا سال:</strong> تقریباً 2580 – 2560 قبل مسیح</p>
+                        <p><strong>تفصیل:</strong> غزہ کے اہرام قدیم مصر کے قدیم ترین اور مشہور ترین اہرام ہیں۔ ان میں سب سے بڑا خوفو کا اہرام ہے جو دنیا کے قدیم سات عجائبات میں سے واحد عجوبہ ہے جو آج بھی بڑی حد تک محفوظ ہے۔</p>
+                    </div>
+                </div>
+                <div class="page-controls">
+                    <button class="nav-btn prev-btn" onclick="prevPage()">پچھلا صفحہ</button>
+                    <button class="nav-btn" onclick="alert('سفر ختم ہوا۔ امید ہے آپ کو پسند آیا ہوگا۔')">ختم</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
